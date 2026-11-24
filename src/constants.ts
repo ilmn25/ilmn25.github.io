@@ -26,6 +26,7 @@ export const PERSONAL_INFO = {
   },
   social: {
     github: "https://github.com/ilmn25",
+    linkedin: "https://www.linkedin.com/in/ilmn25/",
     resume:
       "https://drive.google.com/file/d/1P1UyfO9vZ53ws1RMmIF0d_Vlp0aZM0N6/view?usp=sharing",
     cv: "https://docs.google.com/document/d/1EXzindBoId3J1ePtDNtXYuC0-K_bDDBOZi4cdc-akdk/edit?tab=t.y8yet742xmnd",
