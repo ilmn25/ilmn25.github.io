@@ -1,11 +1,10 @@
 import { Project, Experience, SkillGroup } from "./types";
 
-export const ASSETS_URL =
-  "https://raw.githubusercontent.com/ilmn25/ilmn25.github.io/refs/heads/prod/assets";
+export const ASSETS_URL = `${import.meta.env.BASE_URL}assets`;
 
 export const PERSONAL_INFO = {
   name: "illu",
-  avatar: `${ASSETS_URL}/pfp.png`,
+  avatar: `${ASSETS_URL}/pfp.webp`,
   title:
     "CS student specializing in cloud-hosted services, enterprise systems, and AI-powered tools.",
   description1: "CS student specializing in",
@@ -28,12 +27,11 @@ export const PERSONAL_INFO = {
     github: "https://github.com/ilmn25",
     linkedin: "https://www.linkedin.com/in/ilmn25/",
     resume:
-      "https://drive.google.com/file/d/1P1UyfO9vZ53ws1RMmIF0d_Vlp0aZM0N6/view?usp=sharing",
-    cv: "https://docs.google.com/document/d/1EXzindBoId3J1ePtDNtXYuC0-K_bDDBOZi4cdc-akdk/edit?tab=t.y8yet742xmnd",
+      "https://drive.google.com/file/d/1LmwO5o81uUO0KauV8w56NJjYDAIQF6Fa/view?usp=sharing",
   },
 };
 
-export const PROJECT_NAV = [
+export const PROJECT_NAV = [  
   { id: "illubot", label: "illubot", category: "MCP Agent" },
   { id: "morimori", label: "Morimori", category: "Game Dev" },
   {
@@ -82,18 +80,20 @@ export const SKILLS: SkillGroup[] = [
       "PostgreSQL",
       "MySQL",
       "MongoDB",
+      "Redis",
     ],
   },
   {
-    category: "Frameworks",
+    category: "Frameworks & Platforms",
     skills: [
       "Node.js",
-      "React",
+      "Vite React",
       "React Native",
       "Flask/FastAPI",
       "Next.js",
-      "Vite",
       "Tailwind CSS",
+      "Supabase",
+      "Vercel",
     ],
   },
   {
@@ -103,10 +103,9 @@ export const SKILLS: SkillGroup[] = [
       "Docker",
       "Git",
       "GitHub Actions",
-      "Supabase",
-      "Vercel",
-      "AWS (IAM, ECS, ECR, S3)",
-      "Redis",
+      "Kubernetes",
+      "Nginx",
+      "AWS (IAM, ECS, ECR, S3)", 
     ],
   },
   {
@@ -132,7 +131,7 @@ export const PROJECTS: Project[] = [
       "A high‑performance MCP AI personal agent capable of reducing daily workload for multi‑step digital tasks.",
     category: "ai",
     image: {
-      src: `${ASSETS_URL}/illubot/3.png`,
+      src: `${ASSETS_URL}/illubot/3.webp`,
       alt: "illubot console logs for speech input",
     },
     tags: ["AI Agent", "MCP", "LLM", "RAG", "Pinecone", "Vector DB"],
@@ -148,7 +147,7 @@ export const PROJECTS: Project[] = [
       "A three-tier automated marketing system for Discord that streamlines cross-server posting and deployments.",
     category: "web",
     image: {
-      src: `${ASSETS_URL}/disbatch/1.png`,
+      src: `${ASSETS_URL}/disbatch/1.webp`,
       alt: "Disbatch post composer interface",
     },
     tags: [
@@ -177,7 +176,7 @@ export const PROJECTS: Project[] = [
       "A survival game featuring infinite procedural generation and optimized map partitioning.",
     category: "game",
     image: {
-      src: `${ASSETS_URL}/morimori/1.png`,
+      src: `${ASSETS_URL}/morimori/1.webp`,
       alt: "Morimori procedural world populated with characters",
     },
     tags: [
@@ -202,7 +201,7 @@ export const PROJECTS: Project[] = [
       "A three-tier custom ERP and CRM web application built to streamline Attendance, client communication, and operations management for education centers.",
     category: "web",
     image: {
-      src: `${ASSETS_URL}/counter/18.png`,
+      src: `${ASSETS_URL}/counter/18.webp`,
       alt: "Counter bookings page",
     },
     tags: ["Supabase", "PostgreSQL", "React", "Tailwind", "Stripe"],
@@ -221,7 +220,7 @@ export const PROJECTS: Project[] = [
       "A prompt driven workflow to speed up the migration of legacy SPAs to AI-first IDEs such as Google AI Studio.",
     category: "workflow",
     image: {
-      src: `${ASSETS_URL}/specify/3.png`,
+      src: `${ASSETS_URL}/specify/3.webp`,
       alt: "Generated specification output for a migrated site",
     },
     tags: ["Prompt Engineering", "Specification Generation"],
@@ -239,7 +238,7 @@ export const PROJECTS: Project[] = [
     description: "My digital art portfolio site.",
     category: "art",
     image: {
-      src: `${ASSETS_URL}/illustrations/colored/19.png`,
+      src: `${ASSETS_URL}/illustrations/colored/19.webp`,
       alt: "Colored digital illustration of a character",
     },
     tags: ["cloudflare", "dns", "design"],
@@ -278,11 +277,11 @@ export const EXPERIENCES: Experience[] = [
     ],
     images: [
       {
-        src: `${ASSETS_URL}/ha/1.jpg`,
+        src: `${ASSETS_URL}/ha/1.webp`,
         alt: "Reception and pantry area of the Hospital Authority office",
       },
       {
-        src: `${ASSETS_URL}/ha/2.jpg`,
+        src: `${ASSETS_URL}/ha/2.webp`,
         alt: "Multi-monitor workstation used for infrastructure automation work",
       },
     ],
@@ -299,7 +298,8 @@ export const EXPERIENCES: Experience[] = [
       "TypeScript",
       "FastAPI",
       "Docker",
-      "GitHub Actions",
+      "Kubernetes",
+      "Nginx",
       "AI Orchestration",
       "Video Generation",
     ],
@@ -309,14 +309,15 @@ export const EXPERIENCES: Experience[] = [
     ],
     images: [
       {
-        src: `${ASSETS_URL}/fcms/6.png`,
+        src: `${ASSETS_URL}/fcms/6.webp`,
         alt: "Post-render editor",
       },
       {
-        src: `${ASSETS_URL}/fcms/7.png`,
+        src: `${ASSETS_URL}/fcms/7.webp`,
         alt: "Script and prompt editor pre-render",
       },
     ],
+    links: [{ label: "Pipeline Diagram", url: "/ai-video" }],
     active: true,
   },
   {
@@ -331,11 +332,11 @@ export const EXPERIENCES: Experience[] = [
     ],
     images: [
       {
-        src: `${ASSETS_URL}/fcms/1.jpg`,
+        src: `${ASSETS_URL}/fcms/1.webp`,
         alt: "Capture session software tracking accelerometer telemetry beside the training hall",
       },
       {
-        src: `${ASSETS_URL}/fcms/2.jpg`,
+        src: `${ASSETS_URL}/fcms/2.webp`,
         alt: "Sports hall set up with a numbered target board during data collection",
       },
     ],
@@ -352,7 +353,7 @@ export const EXPERIENCES: Experience[] = [
     ],
     images: [
       {
-        src: `${ASSETS_URL}/fcms/3.jpg`,
+        src: `${ASSETS_URL}/fcms/3.webp`,
         alt: "IT Lab where a stage of the competition was held",
       },
     ],
@@ -369,11 +370,11 @@ export const EXPERIENCES: Experience[] = [
     ],
     images: [
       {
-        src: `${ASSETS_URL}/fcms/4.jpg`,
+        src: `${ASSETS_URL}/fcms/4.webp`,
         alt: "Classroom",
       },
       {
-        src: `${ASSETS_URL}/fcms/8.jpg`,
+        src: `${ASSETS_URL}/fcms/8.webp`,
         alt: "Arduino-powered 3D printer, controlled with C++ code",
       }, 
     ],
@@ -400,11 +401,11 @@ export const EXPERIENCES: Experience[] = [
     ],
     images: [
       {
-        src: `${ASSETS_URL}/counter/18.png`,
+        src: `${ASSETS_URL}/counter/18.webp`,
         alt: "Reception and pantry area of the Hospital Authority office",
       },
       {
-        src: `${ASSETS_URL}/counter/13.png`,
+        src: `${ASSETS_URL}/counter/13.webp`,
         alt: "Multi-monitor workstation used for infrastructure automation work",
       },
     ],
@@ -446,7 +447,7 @@ export const EXPERIENCES: Experience[] = [
     ],
     images: [
       {
-        src: `${ASSETS_URL}/illustrations/sketch/17.png`,
+        src: `${ASSETS_URL}/illustrations/sketch/17.webp`,
         alt: "Digital character sketch illustration",
       },
     ],
