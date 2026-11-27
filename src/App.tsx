@@ -21,6 +21,7 @@ import {
 } from "./constants";
 import {
   Github,
+  Linkedin,
   ChevronDown,
   ExternalLink,
   Expand,
@@ -399,6 +400,15 @@ const App: React.FC = () => {
                         className={socialIconClass}
                       >
                         <Github className="w-6 h-6" />
+                      </a>
+                      <a
+                        href={PERSONAL_INFO.social.linkedin}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="LinkedIn Profile"
+                        className={socialIconClass}
+                      >
+                        <Linkedin className="w-6 h-6" />
                       </a>
                     </div>
                   </RevealOnScroll>
