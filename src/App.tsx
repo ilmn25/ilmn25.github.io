@@ -415,13 +415,19 @@ const App: React.FC = () => {
                 <RevealOnScroll direction="up" delay={200}>
                   <div className="text-slate-600 text-sm md:text-base leading-relaxed font-mono space-y-4 text-center md:text-left">
                     <p>
-                      I'm illu, a Computer Science student at PolyU.
+                      I'm Keyman Kwan, a final-year Computer Science student at PolyU. 
                     </p>
                     <p>
-                      When I was 13, I started self-studying programming. I made dozens of <a href="https://www.youtube.com/watch?v=bydbNS_EmZk" target="_blank" rel="noopener noreferrer" className="underline decoration-slate-300 hover:decoration-slate-500 transition-colors">small games and programs</a> throughout my childhood, which has allowed me to develop a strong background in computers, coding, and digital art.
-                    </p>
-                    <p>
-                      My interest in software development comes from my passion for improvement. programming allows me to create systems that solve problems for myself and others, such as automating things that are slow and inefficient, so I have more time doing things I like! I aim to one day work at a senior position where I can apply my skills in cloud-hosted services, enterprise systems, and AI-powered tools.
+                      Since I was 13, I've self-studied programming during my free time to build things like{" "}
+                      <a
+                        href="https://www.youtube.com/watch?v=bydbNS_EmZk"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="underline decoration-slate-300 hover:decoration-slate-500 transition-colors"
+                      >
+                        small apps and games
+                      </a>
+                      , which shaped how I approach building things from scratch today. I like engineering systems that deliver real value toward meaningful goals. Having experienced working across software engineering, cloud deployment, devops, automation and AI, I hope to join a team where I can not only actualize my skills through delivering production software, but also learn and deepen my skills as an engineer.
                     </p>
                   </div>
                 </RevealOnScroll>
