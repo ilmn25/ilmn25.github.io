@@ -422,22 +422,25 @@ const App: React.FC = () => {
               className="py-16 bg-slate-50 border-b border-slate-100 scroll-mt-20 overflow-hidden"
             >
               <div className="max-w-4xl mx-auto px-8 md:px-12 lg:px-16">
-                <RevealOnScroll direction="up" delay={200}>
+                <RevealOnScroll direction="up" delay={200}> 
                   <div className="text-slate-600 text-sm md:text-base leading-relaxed font-mono space-y-4 text-center md:text-left">
                     <p>
-                      I'm Keyman Kwan, a final-year Computer Science student at PolyU. 
+                      I'm Keyman Kwan, a final-year Computer Science student at PolyU. My previous experiences include working across software engineering, cloud deployment, devops, automation and AI. 
                     </p>
                     <p>
                       Since I was 13, I've self-studied programming during my free time to build things like{" "}
                       <a
-                        href="https://www.youtube.com/watch?v=bydbNS_EmZk"
+                        href="https://www.youtube.com/playlist?list=PLXXvPQF4gVCJqsgMnnApdT6NRaJmpM-3a"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="underline decoration-slate-300 hover:decoration-slate-500 transition-colors"
                       >
                         small apps and games
                       </a>
-                      , which shaped how I approach building things from scratch today. I like engineering systems that deliver real value toward meaningful goals. Having experienced working across software engineering, cloud deployment, devops, automation and AI, I hope to join a team where I can not only actualize my skills through delivering production software, but also learn and deepen my skills as an engineer.
+                      , which shaped how I approach building things from scratch today. 
+                    </p>
+                    <p>
+                      In the future, I hope to work somewhere where I can not only actualize my skills by delivering production systems toward meaningful goals, but also continue improving as an engineer.
                     </p>
                   </div>
                 </RevealOnScroll>
