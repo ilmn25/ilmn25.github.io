@@ -372,13 +372,9 @@ export const EXPERIENCES: Experience[] = [
     ],
     images: [
       {
-        src: `${ASSETS_URL}/fcms/4.webp`,
-        alt: "Classroom",
-      },
-      {
         src: `${ASSETS_URL}/fcms/8.webp`,
         alt: "Arduino-powered 3D printer, controlled with C++ code",
-      }, 
+      },
     ],
   },
   {
